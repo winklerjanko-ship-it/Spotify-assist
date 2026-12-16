@@ -98,6 +98,7 @@ if not spotify_is_running():
         if spotify_is_running():
             pyautogui.sleep(3)
             pyautogui.click(x_spotify, y_spotify)
+            pyautogui.sleep(27)
             break
         time.sleep(3)
     else:
